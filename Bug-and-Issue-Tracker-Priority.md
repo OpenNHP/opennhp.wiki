@@ -19,3 +19,4 @@ __参考__
 
 - http://docs.joomla.org/Bug_and_Issue_Tracker_Priority
 - http://en.opensuse.org/openSUSE:Bug_definitions
+- http://softwaretestingfundamentals.com/defect-priority/
