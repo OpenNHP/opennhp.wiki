@@ -1,7 +1,10 @@
 @global-z-index: 
 
+## CSS
+
+## JS 插件
 
 ## Web 组件
 
 - Gotop:
-  - fixed
+  - .am-gotop-fixed
