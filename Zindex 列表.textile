@@ -1,26 +1,25 @@
-## 全局设置
-- @global-z-index: 1000;
+h2. 全局设置
 
-<table>
-<tbody>
-<tr><td> @z-index-navbar </td><td> @global-z-index + 20 // THIS IS WIDGET </td></tr>
-<tr><td> @z-index-dropdown </td><td> @global-z-index </td></tr>
-<tr><td> @z-index-popover </td><td> @global-z-index + 10 </td></tr>
-<tr><td> @z-index-tooltip </td><td> @global-z-index + 30 </td></tr>
-<tr><td> @z-index-tooltip </td><td> @global-z-index + 30 </td></tr>
-<tr><td> @z-index-navbar-fixed </td><td> @global-z-index + 30 </td></tr>
-<tr><td> @z-index-modal-background </td><td> @global-z-index + 40 </td></tr>
-<tr><td> @z-index-modal </td><td> @global-z-index + 50 </td></tr>
-<tr><td> @z-index-paragraph </td><td> @global-z-index + 60  // THIS IS WIDGET </td></tr>
-<tr><td> @z-index-figure </td><td> @global-z-index + 60 </td></tr>
-<tr><td> @z-index-sticky </td><td> @global-z-index + 19 </td></tr>
-<tr><td> @z-index-mainnav </td><td> @global-z-index + 30 </td></tr>
-<tr><td> @z-index-dimmer </td><td> @global-z-index + 20 </td></tr>
-<tr><td> @offcanvas-z-index </td><td> @global-z-index + 30 </td></tr>
-</tbody>
-</table>
+* @global-z-index: 1000;
+
+|_. 变量名 |_. 变量值 |
+| @z-index-navbar | @global-z-index + 20 // THIS IS WIDGET |
+| @z-index-dropdown | @global-z-index |
+| @z-index-popover | @global-z-index + 10 |
+| @z-index-tooltip | @global-z-index + 30 |
+| @z-index-tooltip | @global-z-index + 30 |
+| @z-index-navbar-fixed | @global-z-index + 30 |
+| @z-index-modal-background | @global-z-index + 40 |
+| @z-index-modal | @global-z-index + 50 |
+| @z-index-paragraph | @global-z-index + 60  // THIS IS WIDGET |
+| @z-index-figure | @global-z-index + 60 |
+| @z-index-sticky | @global-z-index + 19 |
+| @z-index-mainnav | @global-z-index + 30 |
+| @z-index-dimmer | @global-z-index + 20 |
+| @offcanvas-z-index | @global-z-index + 30 |
       
-## CSS
+h2. CSS
+
 <table>
 <thead><th>名称</th><th>class</th><th>z-index 值</th><th>变量</th><th>方式</th></thead>
 <tr>
@@ -52,7 +51,8 @@
 <td>utility</td><td><code>.am-angle::after</code></td><td> 1 </td><td> -- </td><td> position: absolute </td>
 </tr>
 </table>
-## JS 插件
+
+h2. JS 插件
 
 <table>
 <thead><th>名称</th><th>class</th><th>z-index 值</th><th>变量</th><th>方式</th></thead>
