@@ -1,3 +1,23 @@
+Amaze UI 中整个页面被分成三层。
+
+* 1.背景层：主题内容背后的内容，最基础的层。
+* 2.视觉层：主体内容，属于中间的层。
+* 3.前置层：主题内容上漂浮的内容，视觉上最上面的层，保证了这层中的内容永远在其它层的上面。
+* web 组件层级高于别的组件层级。
+
+Amaze UI 中目前没有背景层，不做讨论。
+
+视觉层:
+
+* web 组件: 1.Menu 2. GoTop 3. Navbar 
+* js 插件:  1. Sticky 2. NProgress 3. DropDown 4. Popover 
+* css : 1. topbar
+
+前置层:
+
+* web 组件: 1. Figure 2. Gallery 3. Paragraph 
+* js 插件:  1. Modal 2. OffCanvas
+
 h2. 全局设置
 
 * @global-z-index: 1000;
