@@ -18,6 +18,88 @@ Amaze UI 中目前没有背景层，不做讨论。
 * web 组件: 1. Figure 2. Gallery 3. Paragraph 
 * js 插件:  1. Modal 2. OffCanvas
 
+视觉层:
+
+<table>
+	<thead><th> 模块名称 </th><th> className </th><th> z-index 值</th><th> 变量 </th></thead>
+	<tbody>
+		<tr>
+			<td> css - Topbar </td><td> .am-topbar-fixed-top[bottom] </td><td> 1000 </td><td> @z-index-topbar-fixed </td>
+		</tr>
+		<tr>
+			<td> js - DropDown </td><td> .am-dropdown-content </td><td> 1010 </td><td> @z-index-dropdown </td>
+		</tr>
+		<tr>
+			<td> js - Popover </td><td> .am-popup </td><td> 1020 </td><td> @z-index-popover </td>
+		</tr>
+		
+		<tr>
+			<td> js - NProgress </td><td> .nprogress-bar [.nprogress-spinner] </td><td> 1030 </td><td> @z-index-nprogress </td>
+		</tr>
+		<tr>
+			<td> js - Sticky </td><td> .am-sticky </td><td> 1040 </td><td> @z-index-sticky </td>
+		</tr>
+
+		
+		<tr>
+			<td> web 组件 - Navbar </td><td> .am-navbar </td><td> 1050 </td><td> @z-index-navbar </td>
+		</tr>
+		
+		<tr>
+			<td> web 组件 - GoTop </td><td> .am-gotop-fixed </td><td> 1060 </td><td> @z-index-gotop </td>
+		</tr>
+		<tr>
+			<td> web 组件 - Menu </td><td> menu </td><td> 1070 </td><td> @z-index-menu </td>
+		</tr>
+	</tbody>		
+</table>
+
+前置层：
+
+<table>
+	<thead><th> 模块名称 </th><th> className </th><th> z-index 值</th><th> 变量 </th></thead>
+	<tbody>
+		<tr>
+			<td rowspan="2"> js - OffCanvas </td><td> .am-offcanvas </td><td> 1080 </td><td> @offcanvas-z-index </td>
+		</tr>
+		<tr>
+			<td> .am-offcanvas-bar </td><td> 1080 + 1 </td><td> - </td>
+		</tr>
+
+		<tr>	
+			<td> js - Dimmer </td><td> .am-dimmer </td><td> 1090 </td><td> @z-index-dimmer </td>
+		</tr>
+
+		<tr>
+			<td rowspan="5"> js - Modal </td><td> .am-modal </td><td> 1100 </td><td> @z-index-modal </td>
+		</tr>
+		<tr>
+			<td> .am-modal .am-modal-out </td><td> 1100 - 1 </td><td> - </td>
+		</tr>
+		<tr>
+			<td> .am-modal-actions </td><td> 1100 </td><td> - </td>
+		</tr>
+		<tr>
+			<td> .am-modal-actions .am-modal-out </td><td> 1100 - 1 </td><td> - </td>
+		</tr>
+		<tr>
+			<td> .am-popup </td><td> 1100 + 1 </td><td> - </td>
+		</tr>
+
+		<tr>
+			<td> js - pureview Figure/Gallery </td><td> .am-pureview </td><td> 1110 </td><td> @z-index-pureview </td>
+		</tr>
+		
+		<tr>
+			<td rowspan="2"> web 组件 - Paragraph </td><td> .am-paragraph-wrap </td><td> 1120 </td><td> @z-index-paragraph </td>
+		</tr>
+		<tr>
+			<td> .am-paragraph-wrap header </td><td> 1120 + 1 </td><td> - </td>
+		</tr>		
+		
+	</tbody>		
+</table>
+
 h2. 全局设置
 
 * @global-z-index: 1000;
