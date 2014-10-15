@@ -582,7 +582,3 @@ var obj = {
 - [Google JavaScript Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
 - [JSDoc Tag Reference](https://code.google.com/p/jsdoc-toolkit/wiki/TagReference)
 - [Code Conventions for the JavaScript Programming Language](http://javascript.crockford.com/code.html)
-- []()
-
-
-*Revision: 2014.10.15*
