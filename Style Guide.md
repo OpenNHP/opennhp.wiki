@@ -1,7 +1,7 @@
 ## 基本规范
 
 - [HTML/CSS Style Guide](https://github.com/allmobilize/amazeui/blob/master/docs/styleguide/html-css-guide.md)
-- [JavaScript Style Guide](https://github.com/allmobilize/amazeui/blob/master/docs/styleguide/html-css-guide.md)
+- [JavaScript Style Guide](https://github.com/allmobilize/amazeui/blob/master/docs/styleguide/javascript-guide.md)
 
 ## Amaze UI 开发规范
 
