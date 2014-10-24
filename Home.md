@@ -1,1 +1,2 @@
-Welcome to the amazeui wiki!
+欢迎来到 Amaze UI Wiki。
+
