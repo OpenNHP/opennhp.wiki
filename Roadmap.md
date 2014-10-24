@@ -21,12 +21,19 @@
 
 ### 具体功能
 
+__CSS__：
+
+- 表格增加针对单元格高亮样式；
+- 面包屑导航增加 `>` 分隔符样式；
+- 分页添加 `.am-disabled` 以后不可点击事件（[pointer-events](https://developer.mozilla.org/en-US/docs/Web/CSS/pointer-events)）；
+- `一些返回，左右箭头什么的做的有点小，或者可以吧感应区域放大不好点。` 
+
 __新增插件__：
 
 - #26 `radio`/`checkbox` 默认样式覆写；
 - #27 `select` 元素样式覆写，桌面端采用下拉的方式，移动端采用侧滑方式；
 - 基于 H5 的文件上传组件；
-- 日历组件；
+- 日历组件（参考[MobiScroll](http://demo.mobiscroll.com/calendar)）；
 - #20 本地存储组件；
 - ~~整合 echars 组件（TBD）；~~ 此类功能插件建议直接使用第三方，没必要整合进 UI 框架
 - ...
