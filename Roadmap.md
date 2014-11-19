@@ -17,16 +17,17 @@
 - 调整网格系统 Class 命名，更彻底地与其他框架隔离；
 - 定制工具：提供文件按需打包功能，调色等功能在往后推；
 
-## 计划列表
+__CSS 调整__
+- [x] 表格增加针对单元格高亮样式；
+- [x] 面包屑导航增加 `>` 分隔符样式；
+- [x] 分页添加 `.am-disabled` 以后不可点击事件（[pointer-events](https://developer.mozilla.org/en-US/docs/Web/CSS/pointer-events)）；
+- `一些返回，左右箭头什么的做的有点小，或者可以吧感应区域放大不好点。` 
+
+## 2.x 计划列表
 
 ### 具体功能
 
 __CSS__：
-
-- 表格增加针对单元格高亮样式；
-- 面包屑导航增加 `>` 分隔符样式；
-- 分页添加 `.am-disabled` 以后不可点击事件（[pointer-events](https://developer.mozilla.org/en-US/docs/Web/CSS/pointer-events)）；
-- `一些返回，左右箭头什么的做的有点小，或者可以吧感应区域放大不好点。` 
 
 __新增插件__：
 
