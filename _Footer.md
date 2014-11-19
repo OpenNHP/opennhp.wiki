@@ -1,1 +1,1 @@
-> 时光静好，与君语；细水流年，与君同。—— Amaze UI
+[官网](http://amazeui.org/) | [开发路线图](https://github.com/allmobilize/amazeui/wiki/Roadmap)
