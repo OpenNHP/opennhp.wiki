@@ -21,7 +21,7 @@ __CSS 调整__
 - [x] 表格增加针对单元格高亮样式；
 - [x] 面包屑导航增加 `>` 分隔符样式；
 - [x] 分页添加 `.am-disabled` 以后不可点击事件（[pointer-events](https://developer.mozilla.org/en-US/docs/Web/CSS/pointer-events)）；
-- `一些返回，左右箭头什么的做的有点小，或者可以吧感应区域放大不好点。` 
+- [x] `一些返回，左右箭头什么的做的有点小，或者可以吧感应区域放大不好点。` 
 
 ## 2.x 计划列表
 
