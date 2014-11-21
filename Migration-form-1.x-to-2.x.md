@@ -33,6 +33,10 @@
 - `IMPROVED` 调整部分代码以兼容 jQuery 及 IE 9；
 - `NEW` #70 Slider 增加初始化接口及用户操作间隔一段时间以后恢复自动播放选项。
 
+## Web 组件
+
+- `IMPROVED` Menu、Header 按钮尺寸增大，更容易点击。
+
 ## 不支持 IE9 及更低版本的部分
 
 ### CSS
