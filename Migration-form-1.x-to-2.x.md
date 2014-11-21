@@ -28,4 +28,20 @@
 
 - `CHANGED` 使用 jQuery 替代 Zepto.js；
 - `REMOVED` 不再使用 Sea.js；
-- `CHANGED` 自定义事件命名由 `:` 分隔符改为 `.` 分隔符。
+- `CHANGED` 所有模块接口通过 `$.AMUI` 暴露，部分插件添加到 `$.fn`；
+- `CHANGED` 自定义事件命名由 `:` 分隔符改为 `.` 分隔符；
+- `IMPROVED` 调整部分代码以兼容 jQuery 及 IE 9。
+
+## 不支持 IE9 及更低版本支持的部分
+
+### CSS
+
+- 涉及 CSS3 animation 的效果；
+- CSS3 transition；
+
+### JS
+
+- Smooth Scroll
+- ScrollSpy
+
+### 所有 Web 组件
