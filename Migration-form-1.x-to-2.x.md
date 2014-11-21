@@ -30,7 +30,8 @@
 - `REMOVED` 不再使用 Sea.js；
 - `CHANGED` 所有模块接口通过 `$.AMUI` 暴露，部分插件添加到 `$.fn`；
 - `CHANGED` 自定义事件命名由 `:` 分隔符改为 `.` 分隔符；
-- `IMPROVED` 调整部分代码以兼容 jQuery 及 IE 9。
+- `IMPROVED` 调整部分代码以兼容 jQuery 及 IE 9；
+- `NEW` #70 Slider 增加初始化接口及用户操作间隔一段时间以后恢复自动播放选项。
 
 ## 不支持 IE9 及更低版本的部分
 
