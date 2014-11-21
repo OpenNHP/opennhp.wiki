@@ -44,4 +44,4 @@
 - Smooth Scroll
 - ScrollSpy
 
-### 所有 Web 组件
+### 所有 Web 组件都不考虑 IE 9 及更低版本支持
