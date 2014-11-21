@@ -1,5 +1,18 @@
 ## CSS
 
+### 基础变化
+
+- 移除所有标准属性的浏览器前缀，构建的时候通过 AutoPrefixer 添加；
+- 部分组件中开始使用 Flexbox，兼容 IE 9 的样式独立到 `legacy.ie.less`。
+
+### 网格
+
+- `CHANGED` #112 重命名网格 class，{break-point}-col-{n} -> .am-u-{break-point}-{n};
+
+### 等分网格
+
+- `CHANGED` #112 重命名等分网格 class，{break-point}-block-grid-{n} -> .am-avg-{break-point}-{n};
+
 ### 图片
 
 - `CHANGED` 移除 `.am-img-bdrs`，使用 `.am-radius` 替代；
