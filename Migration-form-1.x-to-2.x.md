@@ -24,6 +24,15 @@
 - `CHANGED` `.am-table-bdrs` 重命名为 `.am-table-radius`；
 - `NEW` 单元格状态更多颜色。 
 
+### 评论列表 Comment
+
+- `IMPOROVED` 头像大小调整为响应式，在小屏幕上头像变小；
+- `NEW` 增加评论操作（编辑、删除等）样式。
+
+### 缩略图 Thumbnail
+
+- `NEW` 增加缩略图列表样式 `.am-thumbnails`。
+
 ## JS
 
 - `CHANGED` 使用 jQuery 替代 Zepto.js；
