@@ -44,7 +44,8 @@
 
 ## Web 组件
 
-- `IMPROVED` Menu、Header 按钮尺寸增大，更容易点击。
+- `IMPROVED` Menu、Header 按钮尺寸增大，更容易点击；
+- `REMOVED` 删除搜狐畅言组件。
 
 ## 不支持 IE9 及更低版本的部分
 
