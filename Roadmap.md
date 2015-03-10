@@ -28,7 +28,7 @@ __CSS 调整__
 - [x] 分页添加 `.am-disabled` 以后不可点击事件（[pointer-events](https://developer.mozilla.org/en-US/docs/Web/CSS/pointer-events)）；
 - [x] `一些返回，左右箭头什么的做的有点小，或者可以吧感应区域放大不好点。` 
 
-## 2.x 计划列表
+## v2.x
 
 ### 具体功能
 
