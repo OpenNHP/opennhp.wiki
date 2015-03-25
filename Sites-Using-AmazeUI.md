@@ -1,13 +1,45 @@
 **请按照网站名称音序排列：**
+* M - Mobile
+* R - Responsive
 
-##B##
+##B
 
 - [BT磁力搜索](http://www.btziyuan.com/word/%E5%88%BA%E6%9D%80%E9%87%91%E6%AD%A3%E6%81%A9.html)
+- [博文中国](http://www.bowenzh.com/) [R]
+
+##D
+
+- [Dlab | 限量插画T恤众筹平台](http://dlab.so/) [R]
+
+##H
+
+- [虎居手机站](http://m.aihuju.com/) [M]
 
 ##J##
 
-- [矩道优达（计蒜客官网）](http://www.judaoyouda.com/)
+- [矩道优达（计蒜客官网）](http://www.judaoyouda.com/) [R]
 
-##N##
+##M
+
+- [墨迹文艺](http://www.mojiwenyi.com/) [R]
+
+##N
 
 -  [南昌大学空间科学与技术研究院](http://isst.ncu.edu.cn)
+
+##O
+
+- [欧欧官网移动版](http://www.ooyby.com/m) [M]
+
+##S
+
+- [十二叔](http://www.jayqqaa12.com/) [R]
+
+##X
+
+- [心愿说](http://xinyuanshuo.sinaapp.com/) [R]
+- [校园微网](http://www.xiaoyuanww.com/) [R]
+- [西电蹭课小助手](http://1.xduclasshelper.sinaapp.com/) [R]
+##Z
+
+- [站长搜索](http://www.adminso.com/) [M]
