@@ -25,7 +25,7 @@
 
 ##N
 
--  [南昌大学空间科学与技术研究院](http://isst.ncu.edu.cn)
+-  [南昌大学空间科学与技术研究院](http://isst.ncu.edu.cn) [R]
 
 ##O
 
@@ -44,6 +44,7 @@
 - [心愿说](http://xinyuanshuo.sinaapp.com/) [R]
 - [校园微网](http://www.xiaoyuanww.com/) [R]
 - [西电蹭课小助手](http://1.xduclasshelper.sinaapp.com/) [R]
+
 ##Z
 
 - [站长搜索](http://www.adminso.com/) [M]
