@@ -31,6 +31,10 @@
 
 - [欧欧官网移动版](http://www.ooyby.com/m) [M]
 
+##R
+
+- [二十二世纪 - 文化造范派](http://www.my22cn.com/) [R]
+
 ##S
 
 - [十二叔](http://www.jayqqaa12.com/) [R]
