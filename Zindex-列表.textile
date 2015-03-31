@@ -33,6 +33,7 @@ Amaze UI 中目前没有背景层，不做讨论。
 <tr><td> @z-index-modal </td><td> @global-z-index + 110 </td></tr>
 <tr><td> @z-index-pureview </td><td> @global-z-index + 120 </td></tr>
 <tr><td> @z-index-nprogress </td><td> @global-z-index + 1000 </td></tr>
+<tr><td> @z-index-header-fixed</td><td> @global-z-index + 10 //widget </td></tr>
 <tr><td> @z-index-navbar </td><td> @global-z-index + 10 //widget </td></tr>
 <tr><td> @z-index-gotop-fixed </td><td> @global-z-index + 40 //widget </td></tr>
 <tr><td> @z-index-menu </td><td> @global-z-index + 50 //widget </td></tr>
