@@ -1,4 +1,5 @@
 **请按照网站名称音序排列：**
+* D - Desktop
 * M - Mobile
 * R - Responsive
 
@@ -44,6 +45,10 @@
 - [心愿说](http://xinyuanshuo.sinaapp.com/) [R]
 - [校园微网](http://www.xiaoyuanww.com/) [R]
 - [西电蹭课小助手](http://1.xduclasshelper.sinaapp.com/) [R]
+
+##U
+
+- [约拍啦](http://www.yuepaila.com) [D]
 
 ##Z
 
