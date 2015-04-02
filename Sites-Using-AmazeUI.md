@@ -16,9 +16,13 @@
 
 - [虎居手机站](http://m.aihuju.com/) [M]
 
-##J##
+##J
 
 - [矩道优达（计蒜客官网）](http://www.judaoyouda.com/) [R]
+
+##K
+
+- [靠谱](http://m.wozuikaopu.com/) [M]
 
 ##M
 
@@ -48,7 +52,7 @@
 
 ##U
 
-- [约拍啦](http://www.yuepaila.com) [D]
+- [约拍啦](http://www.yuepaila.com) [D, M]
 
 ##Z
 
