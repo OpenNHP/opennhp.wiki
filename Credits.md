@@ -10,7 +10,7 @@ Amaze UI 的诞生，依托于 GitHub 及其他技术社区上一些优秀的资
 
 Amaze UI 使用 [WebStorm](http://www.jetbrains.com/webstorm/) 开发，感谢 [JetBrains](http://www.jetbrains.com/) 提供 Open Source License。
 
-<a href="http://www.jetbrains.com/webstorm/"><img src='/i/docs/webstorm_logo.gif' width="360"></a>
+<a href="http://www.jetbrains.com/webstorm/"><img src='http://a.static.amazeui.org/assets/2.x/i/docs/webstorm_logo.gif' width="360"></a>
 
 
 ## 感谢所有媛猿员
