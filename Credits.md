@@ -17,7 +17,7 @@ Amaze UI 使用 [WebStorm](http://www.jetbrains.com/webstorm/) 开发，感谢 [
 
 整理过程难免有遗漏，请见谅！（排名不分先后）
 
-一般我们会在评论和 Issue 中直接致谢，无法一一整理到这里，**你也可以在 `docs/getting-started/credits.md` 加上自己的名字 PR 给我们**。
+一般我们会在评论和 Issue 中直接致谢，无法一一整理到这里，**请见谅**！
 
 ### v2.0.0
 
