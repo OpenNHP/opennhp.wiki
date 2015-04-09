@@ -55,6 +55,10 @@
 
 - [约拍啦](http://www.yuepaila.com) [D, M]
 
+##Y
+
+- [娱乐猫](http://m.yulemao.cn/index.php)[M]
+
 ##Z
 
 - [站长搜索](http://www.adminso.com/) [M]
