@@ -34,6 +34,7 @@
 - [retina.js](https://github.com/imulus/retinajs): 根据设备屏幕渲染 retina 图片
 - [Magnific Popup](https://github.com/dimsemenov/Magnific-Popup)
 - [jQuery OWL Carousel](https://github.com/OwlFonk/OwlCarousel): jQuery 响应式图片轮播
+- [PhotoSwipe](http://photoswipe.com/)
 
 ### 动画相关
 
