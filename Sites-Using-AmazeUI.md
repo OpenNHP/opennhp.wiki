@@ -16,6 +16,7 @@
 ##H
 
 - [虎居手机站](http://m.aihuju.com/) [M]
+- [Hi 罗](http://www.hiluoapp.com/) [R]
 
 ##J
 
