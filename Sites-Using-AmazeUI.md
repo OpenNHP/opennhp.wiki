@@ -29,7 +29,7 @@
 
 ##M
 
-- [墨迹文艺](http://www.mojiwenyi.com/) [R]
+- ~~[墨迹文艺](http://www.mojiwenyi.com/) [R]~~
 
 ##N
 
