@@ -1,5 +1,3 @@
-## Amaze UI Mobile
-
 ## v3.x
 
 **TBD**
