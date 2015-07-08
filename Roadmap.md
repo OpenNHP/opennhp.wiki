@@ -1,11 +1,15 @@
+## Amaze UI Mobile
+
 ## v3.x
 
 **TBD**
 
-- Amaze UI React?
-- Amaze UI for Apps?
+- 使用 ES2015 重写？
+- 转向 SASS？
 
 ## v2.x
+
+- 衍生版本：Amaze UI React
 
 ### 基础架构
 
