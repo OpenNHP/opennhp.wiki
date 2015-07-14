@@ -47,6 +47,7 @@
 
 - [十二叔](http://www.jayqqaa12.com/) [R]
 - [书问](http://m.bookask.com/) [m]
+- [搜我们](http://sowm.cn/) [R]
 
 ##X
 
