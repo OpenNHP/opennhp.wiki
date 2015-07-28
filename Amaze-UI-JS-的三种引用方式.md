@@ -8,11 +8,11 @@ UMD 是 Universal Module Definition 的缩写，翻译成中文就是「通用�
 - AMD：具体定义[参见规范][amd]，耳熟能详的 RequireJS 无疑是最流行的 AMD 加载器。
 - CommonJS：Node.js 模块规范，随着 Browserify 等工具的流行延伸到前端。Amaze UI 也是在前端使用 CommonJS 的推崇者和实践者。
 
-相应地，UMD 化的 Amaze UI JS 可以以不同的方式在上面三种场景中使用。
+UMD 实现了一个模块同时支持三种场景。相应地，UMD 化的 Amaze UI JS 在不同的场景中引用方式略有区别。
 
 ## Global
 
-全局模式，最常规的方式，也是学习 JavaScript 是最早接触的方式，在 `<script>` 标签中引入 `amazeui.js`，然后编写自己的应用逻辑即可（[在线演示](http://bin.amazeui.org/mesena)，请打开控制台查看 log）。
+全局模式，最常规的方式，也是学习 JavaScript 时最早接触的方式，在 `<script>` 标签中引入 `amazeui.js`，然后编写自己的应用逻辑（[在线演示](http://bin.amazeui.org/mesena)，请打开控制台查看 log）。
 
 ```html
 <script src="http://code.jquery.com/jquery-2.1.4.min.js"></script>
@@ -53,7 +53,7 @@ Amaze UI JS 在全局对象上的属性名称为 `AMUI`，如上面的代码所�
 </script>
 ```
 
-随着浏览器端 CommonJS 的流行，个人不再推荐继续使用 AMD，实在不喜欢引入一个额外的加载器然后写一堆配置。
+随着浏览器端 CommonJS 的流行，个人不再推荐继续使用 AMD，你不觉得引入一个额外的加载器然后写一堆配置很烦么？还有那个什么 SystemJS，不知道冒出干嘛。
 
 ## CommonJS
 
