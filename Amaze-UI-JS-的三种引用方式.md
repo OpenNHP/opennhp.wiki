@@ -2,10 +2,10 @@
 
 Amaze UI 从 [`2.4.0`][v24] 开始，以 UMD 形式打包。
 
-UMD 是 Universal Module Definition 的缩写，翻译成中文就是「通用模块定义」。在 JavaScript 社区，存在三种主流的 JS 模块化形式，Global、[AMD][amd]、CommonJS[cjs]。
+UMD 是 Universal Module Definition 的缩写，翻译成中文就是「通用模块定义」。JavaScript 社区存在三种主流的 JS 模块化形式：Global、[AMD][amd]、[CommonJS][cjs]。
 
-- Global：每个模块在全局对象上导出一个变量，在浏览器中这个全局对象就是 `window`。这是最传统的方式，也是最容易出现的命名冲突的，说不定什么时候就那么心有灵犀地和别人取了相同的变量名。正是由于这个问题，社区才有了其他形式的模块化解决方案。
-- AMD：具体定义[参见规范](amd)，大家耳熟能详的 RequireJS 无疑是最流行的 AMD 加载器。
+- Global：每个模块以全局对象属性的形式暴露接口，在浏览器中就是在 `window` 上。这种方式出现的命名冲突的，一不小心就心有灵犀地和别人取了相同的接口名。正是由于这个问题，社区才有了其他形式的模块化解决方案。
+- AMD：具体定义[参见规范][amd]，耳熟能详的 RequireJS 无疑是最流行的 AMD 加载器。
 - CommonJS：Node.js 模块规范，随着 Browserify 等工具的流行延伸到前端。Amaze UI 也是在前端使用 CommonJS 的推崇者和实践者。
 
 相应地，UMD 化的 Amaze UI JS 可以以不同的方式在上面三种场景中使用。
@@ -53,11 +53,11 @@ Amaze UI JS 在全局对象上的属性名称为 `AMUI`，如上面的代码所�
 </script>
 ```
 
-随着浏览器端 CommonJS 的流行，个人不再推荐继续使用 AMD。
+随着浏览器端 CommonJS 的流行，个人不再推荐继续使用 AMD，实在不喜欢引入一个额外的加载器然后写一堆配置。
 
 ## CommonJS
 
-首先安装 jQuery、Amaze UI 并保存进依赖：
+首先安装 jQuery、Amaze UI 并保存依赖：
 
 ```
 npm install jquery amazeui --save
@@ -72,6 +72,9 @@ var AMUI = require('amazeui');
 
 关于以 CommonJS 形式使用 Amaze UI 的更多细节参见 [Amaze UI 入门套件](https://github.com/amazeui/starter-kit)，这里不再赘述。
 
+## 小结
+
+随着 ES2015 规范发布，传统的模块化方式将逐步退出历史舞台。虽然编译工具提供输出 AMD 模块的功能，但个人还是建议使用 CommonJS，以实现前后端代码共享、摆脱加载器。
 
 [v24]:https://github.com/allmobilize/amazeui/releases/tag/v2.4.0
 [umd]:https://github.com/umdjs/umd
