@@ -29,6 +29,8 @@ Amaze UI JS 在全局对象上的属性名称为 `AMUI`，如上面的代码所�
 
 ## AMD
 
+使用 Browserify 打包的时候还有点小问题，定义 AMD 模块的时候没有把 jQuery 注册为依赖，所以需要在 `shim` 中配置，以保证 jQuery 在 Amaze UI JS 之前加载。
+
 [在线演示](http://bin.amazeui.org/kacuvu)，请打开控制台查看 log。
 
 ```html
@@ -51,9 +53,24 @@ Amaze UI JS 在全局对象上的属性名称为 `AMUI`，如上面的代码所�
 </script>
 ```
 
+随着浏览器端 CommonJS 的流行，个人不再推荐继续使用 AMD。
+
 ## CommonJS
 
+首先安装 jQuery、Amaze UI 并保存进依赖：
 
+```
+npm install jquery amazeui --save
+```
+
+使用 Amaze UI：
+
+```js
+var $ = require('jquery');
+var AMUI = require('amazeui');
+```
+
+关于以 CommonJS 形式使用 Amaze UI 的更多细节参见 [Amaze UI 入门套件](https://github.com/amazeui/starter-kit)，这里不再赘述。
 
 
 [v24]:https://github.com/allmobilize/amazeui/releases/tag/v2.4.0
