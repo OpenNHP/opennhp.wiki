@@ -1,0 +1,63 @@
+> 茴香豆的「茴」有 x 种写法，Amaze UI JS 有三种引用方式。
+
+Amaze UI 从 [`2.4.0`][v24] 开始，以 UMD 形式打包。
+
+UMD 是 Universal Module Definition 的缩写，翻译成中文就是「通用模块定义」。在 JavaScript 社区，存在三种主流的 JS 模块化形式，Global、[AMD][amd]、CommonJS[cjs]。
+
+- Global：每个模块在全局对象上导出一个变量，在浏览器中这个全局对象就是 `window`。这是最传统的方式，也是最容易出现的命名冲突的，说不定什么时候就那么心有灵犀地和别人取了相同的变量名。正是由于这个问题，社区才有了其他形式的模块化解决方案。
+- AMD：具体定义[参见规范](amd)，大家耳熟能详的 RequireJS 无疑是最流行的 AMD 加载器。
+- CommonJS：Node.js 模块规范，随着 Browserify 等工具的流行延伸到前端。Amaze UI 也是在前端使用 CommonJS 的推崇者和实践者。
+
+相应地，UMD 化的 Amaze UI JS 可以以不同的方式在上面三种场景中使用。
+
+## Global
+
+全局模式，最常规的方式，也是学习 JavaScript 是最早接触的方式，在 `<script>` 标签中引入 `amazeui.js`，然后编写自己的应用逻辑即可（[在线演示](http://bin.amazeui.org/mesena)，请打开控制台查看 log）。
+
+```html
+<script src="http://code.jquery.com/jquery-2.1.4.min.js"></script>
+<script src="http://cdn.amazeui.org/amazeui/2.4.2/js/amazeui.min.js"></script>
+<script>
+  // 编写应用逻辑（实际使用中建议放到外部 JS 文件中）
+  
+  console.log(AMUI); // 看 AMUI 里面都有什么东西  
+  console.log(window.AMUI === jQuery.AMUI); // -> true
+</script>
+```
+
+Amaze UI JS 在全局对象上的属性名称为 `AMUI`，如上面的代码所示，`window.AMUI === jQuery.AMUI`，在没有使用 UMD 打包以前，Amaze UI JS 通过 `jQuery.AMUI` 暴露接口。为了向下兼容，UMD 化以后任然保留了 jQuery 上的属性。
+
+## AMD
+
+[在线演示](http://bin.amazeui.org/kacuvu)，请打开控制台查看 log。
+
+```html
+<script src="http://cdn.amazeui.org/require.js/2.1.16/require.js"></script>
+<script>
+  requirejs.config({
+    paths: {
+      '$': 'http://code.jquery.com/jquery-2.1.4.min',
+      'amui': 'http://cdn.amazeui.org/amazeui/2.4.2/js/amazeui.min'
+    },
+    shim: {
+      'amui': ['$']
+    }
+  });
+
+  require(['amui'], function(AMUI) {
+    $('body').append('<p>Amaze UI loaded by RequireJS.</p>')
+    console.log(AMUI);
+  });
+</script>
+```
+
+## CommonJS
+
+
+
+
+[v24]:https://github.com/allmobilize/amazeui/releases/tag/v2.4.0
+[umd]:https://github.com/umdjs/umd
+[amd]:https://github.com/amdjs/amdjs-api/wiki/AMD-(%E4%B8%AD%E6%96%87%E7%89%88)
+[cjs]:http://wiki.commonjs.org/wiki/CommonJS
+[rqjs]:http://requirejs.org/
