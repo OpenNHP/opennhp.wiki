@@ -11,7 +11,8 @@
 ##D
 
 - [Dlab | 限量插画T恤众筹平台](http://dlab.so/) [R]
-- [东晟网络] (http://www.ds100.net/) [R]
+- [东晟网络](http://www.ds100.net/) [R]
+- [DedeCMS 移动版主题](http://www.dedecms.com/) [M]
 
 ##H
 
